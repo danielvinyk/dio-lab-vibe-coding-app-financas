@@ -1,89 +1,147 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# 💰 MeuBolso AI
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
+### Seu dinheiro organizado em uma simples conversa.
 
-## ✨ O que é Vibe Coding
+O **MeuBolso AI** é um aplicativo de organização financeira pessoal que utiliza Inteligência Artificial para simplificar o controle de receitas, despesas e metas financeiras.
 
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
+Com uma experiência baseada em conversas naturais, o usuário pode registrar movimentações, consultar seu saldo e receber recomendações personalizadas de economia, sem depender de planilhas ou formulários complexos.
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
+> 🚀 **Status:** Em desenvolvimento | MVP v1.0
 
-## 🎯 Desafio
+---
 
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
+## 🎯 Objetivo
 
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
+Democratizar a organização financeira pessoal por meio de uma experiência simples, intuitiva e inteligente.
 
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+O MeuBolso AI foi idealizado para ajudar pessoas que desejam controlar melhor seu dinheiro, mas encontram dificuldades com aplicativos financeiros tradicionais.
 
-## 🪄 Etapas do Desafio
+### Problemas que queremos resolver
 
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
+- Dificuldade para registrar despesas diariamente.
+- Interfaces financeiras complexas.
+- Falta de organização das movimentações.
+- Pouca personalização das recomendações.
+- Abandono do controle financeiro por falta de praticidade.
 
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
+### Nossa solução
 
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
+Transformar o gerenciamento financeiro em uma conversa.
 
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+---
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+## 💬 Como funciona?
 
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
+O usuário conversa naturalmente com o Agente Financeiro.
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+### Exemplo 1: Registrar despesas
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
-```
+**👤 Usuário:**
+> Gastei R$ 35 no almoço hoje.
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+**🤖 MeuBolso AI:**
+> ✅ Despesa registrada!
+>
+> 💵 Valor: R$ 35,00  
+> 🍽️ Categoria: Alimentação  
+> 📅 Data: Hoje
+>
+> Seu resumo financeiro foi atualizado.
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+### Exemplo 2: Registrar receitas
 
-### 2. Explorando o Lovable na Prática
+**👤 Usuário:**
+> Recebi R$ 3.500 de salário.
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+**🤖 MeuBolso AI:**
+> ✅ Receita registrada!
+>
+> 💰 Valor: R$ 3.500,00  
+> 📂 Categoria: Salário
+>
+> Sua receita mensal foi atualizada.
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+### Exemplo 3: Consultar gastos
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
+**👤 Usuário:**
+> Quanto gastei com alimentação este mês?
 
-### 3. Entregando o Desafio na DIO
+**🤖 MeuBolso AI:**
+> 🍽️ Você gastou R$ 420 com alimentação.
+>
+> Isso representa 12% da sua receita mensal.
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+*Os valores apresentados são exemplos ilustrativos.*
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+---
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
+## ✨ Funcionalidades do MVP
 
-## 💬 Conclusão
+### 💬 1. Chat Financeiro Inteligente
 
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+Registro e consulta de movimentações financeiras por linguagem natural.
+
+**Recursos:**
+- Registrar receitas.
+- Registrar despesas.
+- Consultar saldo mensal.
+- Consultar gastos por categoria.
+- Corrigir transações.
+- Consultar histórico financeiro.
+
+### 🧠 2. Classificação Automática
+
+A Inteligência Artificial identifica automaticamente a categoria das movimentações.
+
+**Categorias iniciais:**
+
+| Categoria | Exemplos |
+|-----------|----------|
+| 🍽️ Alimentação | Restaurantes, mercado, delivery |
+| 🏠 Moradia | Aluguel, água, energia |
+| 🚗 Transporte | Uber, combustível, ônibus |
+| 🏥 Saúde | Farmácia, consultas |
+| 📚 Educação | Cursos, livros |
+| 🎮 Lazer | Cinema, jogos |
+| 🛍️ Compras | Roupas, eletrônicos |
+| 📱 Assinaturas | Netflix, Spotify |
+| 📦 Outros | Despesas diversas |
+
+O usuário poderá corrigir categorias identificadas incorretamente.
+
+### 📊 3. Dashboard Financeiro
+
+Painel com informações financeiras organizadas.
+
+**Indicadores:**
+- Receitas mensais.
+- Despesas mensais.
+- Saldo do período.
+- Gastos por categoria.
+- Evolução financeira.
+- Progresso das metas.
+
+**Cálculo principal:**
+
+Saldo mensal = Receitas registradas - Despesas registradas
+
+> O saldo mensal não representa necessariamente o saldo bancário real.
+
+### 🎯 4. Metas Financeiras
+
+Criação e acompanhamento de objetivos financeiros.
+
+**Exemplos:**
+- Criar reserva de emergência.
+- Economizar para uma viagem.
+- Comprar um veículo.
+- Organizar o pagamento de dívidas.
+
+**Recursos:**
+- Definir valor desejado.
+- Estabelecer prazo.
+- Atualizar valor acumulado.
+- Acompanhar progresso.
+- Receber sugestões para alcançar a meta.
+
+##
