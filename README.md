@@ -439,6 +439,15 @@ Projeto idealizado com foco em tecnologia, inteligência artificial e educação
 
 Licença de software a definir antes da distribuição pública.
 
+INTERAÇÕES COM O LOVABLE 
+
+Crie um app de finanças pessoais com base no seguinte prd
+
+Adicione créditos para continuar
+Seu trabalho está pausado porque você está sem créditos.
+
+5 créditos gratuitos chegam em 5 horas.
+
 ---
 
 <p align="center">
